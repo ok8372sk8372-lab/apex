@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#122e43"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>2310 APEX | 미강중2 정예준 기말고사 파이널 리포트</title>
+<style>
+:root{--navy:#122e43;--navy-2:#203f56;--ink:#152d40;--text:#3c4f5e;--muted:#738494;--blue:#7399b4;--blue-light:#eaf1f6;--cream:#f7f5ee;--cream-dark:#b49a68;--red:#b6534e;--red-bg:#fff0ed;--green:#237865;--line:#dbe4eb;--page:#f6f8fa;--white:#fff;--radius:13px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--page);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;letter-spacing:-.025em;line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #7da3cc;outline-offset:3px}
+button:disabled{cursor:default}
+.header{background:var(--navy);color:var(--white)}
+.header-inner{max-width:1040px;margin:0 auto;padding:15px 28px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-size:21px;font-weight:820;letter-spacing:-.04em}.logo span{font-weight:500;margin-left:6px;font-size:11px;letter-spacing:.12em;color:#b2cad7}
+.header-mark{font-size:11px;font-weight:650;color:#c3d4dd}
+.container{max-width:1040px;margin:0 auto;padding:35px 28px 64px}
+.micro{color:#57728a;font-size:12px;letter-spacing:.045em;font-weight:750}
+h1,h2,h3,p{margin-top:0}
+.title-row{display:flex;align-items:end;justify-content:space-between;gap:16px}
+h1{font-size:clamp(26px,4vw,37px);line-height:1.25;letter-spacing:-.055em;margin:10px 0 7px;font-weight:820}
+.lead{font-size:14px;color:var(--text);margin:0;line-height:1.75}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:15px}
+.pill{font-size:11px;border:1px solid #d7e1e8;background:white;border-radius:999px;padding:5px 10px;color:#586e7f;font-weight:650}
+.pill.demo{background:#f1f6f9;color:#486c86;border-color:#cfdee9}
+.report-btn{border:1px solid #b9cbd6;background:#fff;color:#345d78;border-radius:8px;padding:10px 13px;font-size:12px;font-weight:750;white-space:nowrap}
+.notice{margin-top:20px;border-left:3px solid #839fb0;background:#eef3f6;padding:12px 15px;font-size:12px;color:#536c7d;line-height:1.75}
+.notice strong{color:#25465f}
+.section{margin-top:29px}
+.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
+.section-heading h2{font-size:19px;letter-spacing:-.045em;margin:0;font-weight:820}
+.section-heading .hint{color:#7a8b97;font-size:12px;margin:0;line-height:1.5;text-align:right}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 2px 9px rgba(17,53,82,.025)}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.kpi{padding:20px 19px}
+.kpi-label{color:#627889;font-size:12px;font-weight:720}
+.kpi strong{display:block;font-size:clamp(22px,3vw,32px);letter-spacing:-.05em;margin:5px 0 2px;font-weight:800;font-variant-numeric:tabular-nums}
+.kpi small{color:#8192a1;font-size:11px;display:block;line-height:1.4}
+.kpi:nth-child(2){background:#f5f8fb}
+.keyfinding{margin-top:12px;border:1px solid #d5e2ea;background:#edf3f7;border-radius:10px;padding:16px 19px;display:flex;gap:13px;align-items:flex-start}
+.keyfinding .keynum{font-weight:800;font-size:11px;color:#456d87;white-space:nowrap;margin-top:2px;letter-spacing:.045em}
+.keyfinding strong{font-weight:780;display:block;font-size:15px;line-height:1.45}
+.keyfinding p{margin:3px 0 0;font-size:12px;color:#546c7d;line-height:1.7}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pad{padding:22px}
+.panel-title{font-size:14px;font-weight:790;letter-spacing:-.025em;margin:0 0 17px}
+.compare-row{display:grid;grid-template-columns:110px minmax(0,1fr) 57px;gap:9px;align-items:center;margin:16px 0}
+.compare-row .name{font-size:12px;color:#485f72;font-weight:660}
+.bar-track{height:10px;border-radius:8px;background:#e9eff3;overflow:hidden}
+.bar-fill{height:100%;width:var(--value);background:var(--navy);border-radius:8px}
+.bar-fill.secondary{background:#91aec0}
+.bar-fill.muted{background:#bda16b}
+.compare-row .value{font-size:13px;text-align:right;font-weight:790;font-variant-numeric:tabular-nums}
+.mini-note{font-size:11px;color:#8191a0;line-height:1.65;margin:12px 0 0}
+.result-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.result{border:1px solid #e1e9ee;border-radius:9px;padding:13px 14px}
+.result .round{font-size:12px;color:#567088;font-weight:720}
+.result b{display:block;font-size:25px;letter-spacing:-.035em;line-height:1.35;margin-top:2px;font-variant-numeric:tabular-nums}
+.result small{color:#8093a1;font-size:11px}
+.result .roundbar{height:6px;margin-top:12px;background:#edf2f5;border-radius:4px;overflow:hidden}
+.result .roundbar>span{display:block;height:100%;width:var(--value);background:#7c9eb5}
+.area-row{display:grid;grid-template-columns:132px minmax(0,1fr) 36px;gap:10px;align-items:center;margin:14px 0}
+.area-row span{font-size:12px;color:#4c6273;line-height:1.4}
+.area-row strong{font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+.area-row .bar-track{height:9px}
+.area-row .bar-fill{background:#8aa6b9}
+.area-row:nth-of-type(3) .bar-fill{background:#baaa86}
+.area-row:nth-of-type(4) .bar-fill{background:#baaa86}
+.area-note{font-size:11px;color:#7d8f9f;margin:18px 0 0;line-height:1.75;padding-top:12px;border-top:1px solid #edf1f4}
+.switcher{display:flex;gap:7px;background:#eff3f6;border-radius:8px;padding:4px;width:max-content;max-width:100%}
+.switcher button{border:0;background:transparent;color:#6c8292;border-radius:6px;padding:8px 20px;font-size:12px;font-weight:750}
+.switcher button[aria-pressed="true"]{background:#fff;box-shadow:0 1px 4px #213d5118;color:#234d67}
+.question-card{padding:21px}
+.question-instruct{margin:15px 0 14px;font-size:12px;color:#728795}
+.question-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:7px}
+.q{height:40px;min-width:0;border:1px solid #dde6eb;border-radius:7px;background:#f4f7f9;color:#638096;font-size:12px;font-weight:750}
+.q.wrong{background:var(--red-bg);color:var(--red);border-color:#edc7c2}
+.q[aria-pressed="true"]{outline:2px solid #285f85;outline-offset:2px;box-shadow:0 2px 7px rgba(30,61,80,.09)}
+.q.wrong[aria-pressed="true"]{outline-color:#b6534e;background:#fbe5df}
+.q:focus-visible{outline:3px solid #2d6e99;outline-offset:2px}
+.legend{display:flex;gap:13px;align-items:center;color:#8091a0;font-size:11px;margin-top:13px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;background:#f4f7f9;border:1px solid #dde6eb;border-radius:2px;margin-right:5px;vertical-align:middle}
+.legend i.bad{background:#fff0ed;border-color:#edc7c2}
+.details-panel{margin-top:17px;background:#f8fafb;border:1px solid #dfE8ee;border-radius:10px;padding:17px 18px}
+.details-panel[hidden]{display:none}
+.detail-top{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:720;border-radius:4px;padding:3px 7px;background:#e8eff4;color:#4a6b81}
+.tag.bad{color:#a64d48;background:#f9e8e5}
+.details-panel h3{font-size:16px;line-height:1.45;margin:11px 0 8px}
+.detail-label{font-size:11px;color:#61798c;font-weight:750;margin-top:12px;margin-bottom:3px}
+.detail-text{font-size:13px;color:#415d70;line-height:1.75;margin:0}
+.detail-foot{border-top:1px solid #dfe7ec;margin-top:14px;padding-top:11px;font-size:11px;color:#7a8b98;line-height:1.7}
+.full-list details{border:1px solid #dce5eb;border-radius:10px;background:#fff;margin-top:10px;overflow:hidden}
+.full-list summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 18px;font-size:13px;font-weight:780;cursor:pointer}
+.full-list summary::-webkit-details-marker{display:none}
+.full-list summary .count{color:#7890a2;font-size:11px;font-weight:630}
+.full-list summary::after{content:'+';font-weight:500;font-size:21px;color:#59798e}
+.full-list details[open] summary::after{content:'−'}
+.full-list .list-body{padding:0 18px 18px}
+.full-list .item{display:grid;grid-template-columns:79px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid #eef2f5;font-size:12px}
+.full-list .item .number{color:#a4534e;font-weight:800}
+.full-list .item .item-title{font-weight:700;margin-bottom:3px}
+.full-list .item .item-text{color:#6a7d8b;line-height:1.7}
+.priority-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.priority{padding:19px 19px 17px}
+.priority .priority-num{color:#6c899b;font-size:11px;font-weight:790}
+.priority h3{font-size:15px;margin:6px 0 4px;line-height:1.5}
+.priority .ids{font-size:11px;color:#8a99a4;line-height:1.5;min-height:31px}
+.priority p{font-size:12px;color:#506879;line-height:1.8;margin:13px 0 0}
+.status{padding:18px 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.status-block{display:flex;gap:9px;align-items:flex-start}
+.status-ico{flex:0 0 20px;width:20px;height:20px;border-radius:100%;display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;background:#728b9e;font-weight:800;margin-top:1px}
+.status-ico.ok{background:var(--green)}
+.status-block b{display:block;font-size:12px}.status-block span{display:block;color:#8593a0;font-size:11px;margin-top:2px;line-height:1.5}
+.teacher{background:#f0f4f7;border-radius:10px;padding:19px 21px;margin-top:20px;border:1px solid #dce6ed}
+.teacher h3{font-size:13px;margin:0 0 8px;letter-spacing:-.015em}
+.teacher p{font-size:13px;line-height:1.85;color:#4b6578;margin:0}
+.teacher footer{font-size:11px;color:#7a8f9e;text-align:right;margin-top:9px}
+.report-foot{margin-top:30px;padding-top:17px;border-top:1px solid #dbe4eb;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#8799a7;font-size:11px;line-height:1.65}
+.report-foot b{color:#415d70;font-weight:760}
+
+/* 오답 문항 → 맞춤 재숙제 → 재평가 연계 */
+.assignment-intro{padding:18px 20px;display:flex;align-items:start;justify-content:space-between;gap:16px;background:#f0f5f8}
+.assignment-intro strong{font-size:14px;font-weight:800;display:block}
+.assignment-intro p{font-size:12px;color:#567080;line-height:1.8;margin:5px 0 0;max-width:695px}
+.assignment-intro p b{font-weight:800;color:#2b5168}
+.assignment-pending{flex:none;border-radius:5px;border:1px solid #c9dbe5;background:#fff;color:#52748a;padding:6px 8px;font-size:11px;font-weight:700;white-space:nowrap}
+.assignment-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:11px 0 13px}
+.assignment-steps>div{background:#fff;border:1px solid var(--line);border-radius:9px;padding:13px 12px;min-width:0}
+.step-index{display:block;font-size:10px;font-weight:800;letter-spacing:.03em;color:#7695a9;margin-bottom:5px}
+.assignment-steps b{display:block;font-size:12px;line-height:1.45}
+.assignment-steps small{display:block;font-size:11px;color:#7c90a0;line-height:1.55;margin-top:4px}
+.assignment-group{margin-bottom:9px;overflow:hidden}
+.assignment-group summary{display:flex;gap:13px;align-items:center;list-style:none;cursor:pointer;padding:16px 17px;min-height:77px}
+.assignment-group summary::-webkit-details-marker{display:none}
+.priority-rank{flex:0 0 auto;color:#48718d;font-size:11px;font-weight:800;background:#e8f0f5;border-radius:5px;padding:5px 8px}
+.assignment-summary{flex:1;min-width:0;display:block}
+.assignment-summary strong{display:block;font-size:14px;line-height:1.45}
+.assignment-summary small{display:block;font-size:11px;line-height:1.6;color:#7a8d9b;font-weight:550;margin-top:2px}
+.assignment-state{border:1px solid #e3d9c3;background:#fcf8ef;color:#8e7342;border-radius:5px;padding:4px 7px;font-size:11px;font-weight:700;white-space:nowrap}
+.assignment-chevron{border-right:2px solid #758c9d;border-bottom:2px solid #758c9d;transform:rotate(45deg);width:8px;height:8px;flex:none;margin-left:3px;transition:transform .15s}
+.assignment-group[open] .assignment-chevron{transform:rotate(225deg)}
+.assignment-body{padding:0 17px 15px;border-top:1px solid #edf1f4}
+.assignment-cells{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:13px}
+.assignment-cells>div{border-left:2px solid #aac1d0;padding-left:11px}
+.assignment-cells b{font-size:12px;color:#2c566e}
+.assignment-cells p{font-size:12px;line-height:1.75;color:#516b7c;margin:6px 0 0}
+.assignment-audit{background:#f6f8fa;border-radius:6px;padding:10px 11px;margin:13px 0 0;color:#657d8d;font-size:11px;line-height:1.7}
+.assignment-audit strong{color:#3a6178}.assignment-audit span{margin:0 3px;color:#b5c3cd}
+.plan-footnote{font-size:11px;line-height:1.75;color:#7b8e9d;margin:9px 0 0}
+.assignment-detail-link{display:inline-flex;margin-top:12px;font-size:12px;font-weight:700;color:#2c678d;border:1px solid #c6d8e5;background:#fff;border-radius:7px;padding:8px 11px;text-align:left}
+@media(max-width:760px){.assignment-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.assignment-intro{flex-direction:column;gap:9px}.assignment-cells{grid-template-columns:1fr}}
+@media(max-width:420px){.assignment-steps>div{padding:11px 10px}.assignment-steps b{font-size:11px}.assignment-steps small{font-size:10px}.assignment-group summary{gap:7px;padding:13px 11px;min-height:72px}.assignment-summary strong{font-size:13px}.assignment-summary small{font-size:10px}.priority-rank{font-size:10px;padding:4px 6px}.assignment-state{font-size:10px;padding:3px 4px}.assignment-body{padding:0 12px 13px}.assignment-intro{padding:15px}.assignment-cells p{font-size:11px}}
+@media(max-width:760px){.q{height:44px}.switcher button{min-height:44px}.container{padding:25px 16px 42px}.header-inner{padding:14px 17px}.title-row{align-items:start}.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:1fr}.question-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.priority-list{grid-template-columns:1fr}.priority .ids{min-height:0}.status{grid-template-columns:1fr}.section{margin-top:26px}}
+@media(max-width:420px){.header-mark{font-size:10px}.logo{font-size:18px}.logo span{font-size:9px}.container{padding:21px 13px 35px}h1{font-size:27px}.lead{font-size:12px}.title-row{flex-direction:column;align-items:stretch}.report-btn{align-self:flex-start}.kpi{padding:16px 14px}.kpi strong{font-size:25px}.kpi small{font-size:10px}.section-heading{display:block}.section-heading h2{font-size:17px}.section-heading .hint{text-align:left;margin-top:4px;font-size:11px}.pad,.question-card{padding:17px 15px}.keyfinding{display:block;padding:14px 15px}.keyfinding .keynum{display:block;margin-bottom:7px}.compare-row{grid-template-columns:87px minmax(0,1fr) 45px;gap:6px}.compare-row .name,.compare-row .value{font-size:11px}.result{padding:12px}.result b{font-size:22px}.area-row{grid-template-columns:100px minmax(0,1fr) 31px;gap:6px}.area-row span,.area-row strong{font-size:11px}.full-list .item{grid-template-columns:70px minmax(0,1fr);gap:7px}.full-list summary{padding:13px 14px}.full-list .list-body{padding:0 14px 14px}}
+@media print{
+.assignment-steps{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:5px;margin:5px 0}.assignment-steps>div{padding:7px}.assignment-steps small{font-size:8px}.assignment-steps b{font-size:9px}.assignment-intro{padding:9px;display:block}.assignment-intro p,.plan-footnote{font-size:9px}.assignment-group summary{min-height:0;padding:8px}.assignment-group .assignment-body{display:block!important;padding:0 10px 9px}.assignment-cells{grid-template-columns:1fr 1fr!important;padding-top:7px}.assignment-cells p{font-size:9px}.assignment-cells b{font-size:9px}.assignment-group{break-inside:avoid;margin-bottom:5px}.assignment-detail-link{display:none!important}.assignment-audit{margin-top:5px;padding:6px;font-size:8px}
+
+ body{background:#fff!important;font-size:12px} .header{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .header-inner{padding:10px 16px}.container{max-width:none;padding:12px 10px}.micro{font-size:10px}
+ h1{font-size:28px;margin:5px 0}.lead{font-size:12px}.pills{margin-top:8px}.pill{padding:2px 6px;font-size:9px}
+ .notice{margin-top:9px;padding:8px 10px;font-size:10px}.section{break-inside:auto;margin-top:14px}
+ .section-heading{margin-bottom:6px}.section-heading h2{font-size:15px}.section-heading .hint{font-size:10px}
+ .report-btn,.switcher,.legend,.question-card{display:none!important}
+ .kpi-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:7px}.kpi{padding:10px}.kpi strong{font-size:20px}.kpi-label,.kpi small{font-size:10px}
+ .keyfinding{padding:8px 10px;margin-top:7px}.keyfinding strong{font-size:12px}.keyfinding p{font-size:10px}
+ .cols{grid-template-columns:1fr 1fr!important;gap:8px}.pad{padding:12px}
+ .panel-title{font-size:12px;margin-bottom:8px}.result{padding:7px}.result b{font-size:16px}.compare-row{margin:8px 0;grid-template-columns:88px minmax(0,1fr) 44px}
+ .area-row{grid-template-columns:100px minmax(0,1fr) 26px;margin:9px 0;gap:5px}.area-row span,.area-row strong{font-size:10px}.area-note,.mini-note{font-size:9px;margin-top:7px;padding-top:5px}
+ .full-list{display:block!important}.full-list details{margin-top:0;break-inside:auto}.full-list summary{padding:9px 12px;font-size:11px}.full-list .list-body{display:block!important;padding:0 12px 8px}
+ .full-list .item{font-size:9.5px;padding:6px 0;grid-template-columns:61px minmax(0,1fr);break-inside:avoid}.full-list .item .item-text{line-height:1.4}
+ .priority-list{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px}.priority{padding:10px}.priority h3{font-size:12px;margin:4px 0}.priority p{font-size:10px;margin-top:5px}.priority .ids{font-size:9px;min-height:0}
+ .status{grid-template-columns:repeat(3,minmax(0,1fr))!important;padding:9px;gap:5px}.status-block b{font-size:10px}.status-block span{font-size:9px}
+ .teacher{margin-top:9px;padding:9px}.teacher p{font-size:10px}.teacher h3{font-size:11px}.teacher footer{font-size:9px}
+ .report-foot{margin-top:9px;padding-top:6px;font-size:9px}
+ .card{box-shadow:none}.section,.cols,.priority-list{break-inside:auto}.status-block,.priority,.kpi,.result{break-inside:avoid}
+}
+
+/* 학생별 리포트 */
+body{letter-spacing:-.02em}
+.masthead{display:flex;justify-content:space-between;align-items:end;gap:18px}
+.student-name{font-weight:830;color:#213f56}
+.score-inset{font-size:11px;color:#698498;text-align:right}
+.notice{background:#eef4f7;border-color:#86a5b6}
+.sub-label{display:block;color:#7b90a0;font-size:11px;margin-top:8px}
+.overview-band{padding:20px;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+.group-row{display:grid;grid-template-columns:118px minmax(0,1fr) 57px;gap:9px;align-items:center;margin:13px 0}
+.group-row .name{font-size:12px;color:#516a7b;font-weight:680}
+.group-row .value{font-size:12px;color:#233f56;font-weight:780;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.overview-band .bar-track{height:11px}
+.group-row.missed .bar-fill{background:#bb9288}
+.plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.plan-card{padding:19px 20px;scroll-margin-top:16px}
+.plan-card h3{font-size:14px;line-height:1.5;margin:6px 0}
+.plan-card p{margin:0;font-size:12px;color:#536b7e;line-height:1.78}
+.plan-card .plan-link{font-size:11px;color:#a5544d;font-weight:790}
+.plan-card:target{border-color:#90aebf;box-shadow:0 0 0 3px #e2edf4}
+.q{height:46px;font-size:13px}
+.question-grid{grid-template-columns:repeat(17,minmax(0,1fr));gap:5px}
+.question-instruct{line-height:1.75}
+.original-map{border-top:1px solid #e4edf2;margin-top:14px;padding-top:13px;font-size:11px;color:#7890a1;line-height:1.8}
+.details-panel{background:#f5f9fb}
+.label-note{font-size:11px;color:#7e91a0;margin-top:11px}
+.plan-intro{padding:16px 19px;background:#eef4f7;color:#4a667a;border:1px solid #d6e5ed;border-radius:10px;font-size:12px;line-height:1.8;margin-bottom:12px}
+.plan-intro strong{color:#274b63}
+.print-only{display:none}
+.no-share{color:#748b9c;font-size:11px}
+@media(max-width:900px){.question-grid{grid-template-columns:repeat(9,minmax(0,1fr))}}
+@media(max-width:760px){.question-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.plan-grid{grid-template-columns:1fr}.group-row{grid-template-columns:112px minmax(0,1fr) 55px}.masthead{display:block}.score-inset{text-align:left;margin-top:8px}}
+@media(max-width:420px){.question-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.q{height:44px}.group-row{grid-template-columns:100px minmax(0,1fr) 50px;gap:6px}.group-row .name,.group-row .value{font-size:10px}.plan-card{padding:16px}}
+@media print{
+.print-only{display:block}.question-card,.report-btn{display:none!important}
+.plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.plan-card{padding:12px}
+.plan-card h3{font-size:11px}.plan-card p{font-size:10px}
+.overview-band{padding:12px}
+.group-row{margin:7px 0;grid-template-columns:115px minmax(0,1fr) 55px}
+.keyfinding{break-inside:avoid}
+.student-name{font-size:inherit}
+.print-only table{width:100%;border-collapse:collapse;font-size:10px}
+.print-only td,.print-only th{border-bottom:1px solid #e3e8ec;padding:5px 6px;text-align:left}
+.print-only th{background:#eef4f7}
+}
+.question-grid{grid-template-columns:repeat(11,minmax(0,1fr))}.audit-table{width:100%;border-collapse:collapse;font-size:12px}.audit-table th,.audit-table td{padding:9px 10px;border-bottom:1px solid #e6edf2;text-align:left}.audit-table th{background:#eef4f7}.audit-table .bad{color:#ad514a;font-weight:750}.choice-list{margin:6px 0 0;padding:0;list-style:none}.choice-list li{padding:7px 0;border-top:1px solid #e3ebf0;font-size:12px;line-height:1.75;color:#476173}.detail-source{font-size:11px;color:#7c90a0;margin-top:12px}.static-detail{scroll-margin-top:20px}.static-detail summary{min-height:54px}.static-detail .detail-text{font-size:12px}.static-detail .detail-label{font-size:11px}.print-only h2{font-size:16px}.print-only th,.print-only td{font-size:10px}.score-inset{max-width:210px}.filter-note{font-size:11px;color:#7a8f9f;margin:0}.wrong-chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.wrong-chips a{text-decoration:none;color:#ab5049;background:#fff0ed;border:1px solid #ecc7c3;padding:5px 11px;border-radius:6px;font-size:12px;font-weight:750}.review-plan{padding:19px}.review-plan ol{padding-left:18px;margin:0;color:#4a6577;font-size:12px;line-height:1.9}.review-plan h3{font-size:14px}.section-heading a{font-size:12px;color:#466f89}.subtle{font-size:11px;color:#8192a0}.wrong-summary{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.wrong-summary b{color:#ad514a}.full-list summary::after{margin-left:auto}.full-list .list-body{padding-top:0} @media(max-width:760px){.question-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.audit-table td,.audit-table th{padding:7px 5px;font-size:11px}.score-inset{max-width:none}.switcher button{padding:7px 14px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}} @media print{.wrong-chips,.switcher,.filter-note{display:none!important}.full-list .static-detail{break-inside:avoid}.choice-list li{font-size:9px;padding:3px 0}.static-detail .detail-text{font-size:9.5px}.detail-source{font-size:8px}.static-detail .detail-label{font-size:9px;margin-top:6px}.audit-table td,.audit-table th{padding:4px 6px}.review-plan{padding:10px}.review-plan ol{font-size:10px}.review-plan h3{font-size:11px}.report-foot{break-inside:avoid}.print-table-section{break-before:page}}[hidden]{display:none!important}.question-grid{grid-template-columns:repeat(10,minmax(0,1fr))}.empty-state{padding:23px;border:1px solid #cde4db;background:#f0f8f4;border-radius:12px;color:#2d6958;font-size:13px}.empty-state strong{display:block;font-size:16px;margin-bottom:5px}.audit-scroll{overflow-x:auto}.audit-table th:first-child{width:45px}.audit-table th:last-child{width:50px}.audit-table td:nth-child(3){max-width:400px;overflow-wrap:anywhere}.score-note{font-size:11px;line-height:1.8;color:#738898;margin:12px 0 0}.details-panel p{overflow-wrap:anywhere}.area-row{grid-template-columns:140px minmax(0,1fr) 40px}@media(max-width:760px){.question-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}@media(max-width:420px){.area-row{grid-template-columns:113px minmax(0,1fr) 37px}.header-mark{max-width:120px;text-align:right}.switcher button{padding:7px 11px}.audit-table td{font-size:10px}}@media print{.empty-state{padding:12px}.audit-table td,.audit-table th{font-size:9px}.audit-scroll{overflow:visible}}
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.area-row{grid-template-columns:minmax(112px,1.3fr) minmax(40px,1fr) 42px}
+@media(max-width:650px){.review-grid{grid-template-columns:1fr}}
+@media print{.review-grid{grid-template-columns:1fr}.review-grid article{break-inside:avoid}}
+</style></head><body><header class="header"><div class="header-inner"><div class="logo">2310 APEX<span>WEEKLY REPORT</span></div><div class="header-mark">학생별 학습 리포트</div></div></header>
+<main class="container">
+<div class="micro">미강중2 · 2학기 기말고사 파이널</div>
+<div class="title-row"><div><h1>주간지 학습 분석 리포트</h1><p class="lead"><strong class="student-name">미강중 2학년 정예준</strong> · 2026년 12월 1일 결과 정리</p></div><button type="button" id="printBtn" class="report-btn">인쇄 / PDF로 저장</button></div>
+<p class="lead" style="margin-top:12px">피동 표현과 인용 표현 · 추상화 · 점검하고 조정하며 읽기</p>
+<section class="section">
+<div class="section-heading"><h2>이번 시험 결과</h2><p class="hint">객관식 30문항</p></div>
+<div class="kpi-grid">
+<div class="card kpi"><div class="kpi-label">정답</div><strong>26문항</strong><small>전체 30문항</small></div>
+<div class="card kpi"><div class="kpi-label">정답률</div><strong>86.7%</strong><small>문항 수 기준</small></div>
+<div class="card kpi"><div class="kpi-label">오답</div><strong>4문항</strong><small>2번 · 8번 · 19번 · 20번</small></div>
+<div class="card kpi"><div class="kpi-label">집단 평균 정답률</div><strong>90.0%</strong><small>집단 평균보다 3.3%p 낮음</small></div>
+</div>
+<div class="keyfinding"><div><strong>다음 학습에서 확인할 내용</strong><p>30문항 중 26문항을 맞혔습니다. 피동 표현과 뒤쪽 화장품·관점 관련 독서 문항은 모두 정답입니다. 2·8번은 큰따옴표와 인용 조사를 짝지어 정리하고, 19번은 칸딘스키의 생각을 근거 문장으로 확인해 봅시다. 20번에서는 글이 알려 준 정보와 추가로 알고 싶은 정보를 구분하는 연습이 필요합니다.</p></div></div>
+</section>
+<section class="section">
+<div class="section-heading"><h2>영역별 결과</h2><p class="hint">문항의 주된 평가 내용에 따른 분류</p></div>
+<div class="cols">
+<div class="card pad"><h3 class="panel-title">영역별 정답 / 응시</h3>
+<div class="area-row"><span>피동 표현</span><div class="bar-track"><div class="bar-fill" style="--value:100%"></div></div><strong>6/6</strong></div>
+<div class="area-row"><span>인용 표현</span><div class="bar-track"><div class="bar-fill" style="--value:66.66666666666667%"></div></div><strong>4/6</strong></div>
+<div class="area-row"><span>표현의 효과·윤리</span><div class="bar-track"><div class="bar-fill" style="--value:100%"></div></div><strong>3/3</strong></div>
+<div class="area-row"><span>독서·추상화</span><div class="bar-track"><div class="bar-fill" style="--value:77.77777777777777%"></div></div><strong>7/9</strong></div>
+<div class="area-row"><span>독서·화장품·관점</span><div class="bar-track"><div class="bar-fill" style="--value:100%"></div></div><strong>6/6</strong></div>
+</div>
+<div class="card pad"><h3 class="panel-title">집단 기준 비교</h3>
+<div class="compare-row"><span class="name">정예준</span><div class="bar-track"><div class="bar-fill" style="--value:86.66666666666667%"></div></div><span class="value">86.7%</span></div>
+<div class="compare-row"><span class="name">집단 평균</span><div class="bar-track"><div class="bar-fill secondary" style="--value:90%"></div></div><span class="value">90.0%</span></div>
+<p class="mini-note">이번에 제공된 채점 기록을 기준으로 계산했습니다. 정답률과 평균은 문항 수 기준입니다.</p>
+</div></div>
+</section>
+<section class="section">
+<div class="section-heading"><h2>문항별 분석</h2><p class="hint">번호를 누르면 정답과 판단 근거를 확인할 수 있습니다</p></div>
+<div class="card question-card">
+<div class="switcher" role="group" aria-label="문항 보기"><button id="allFilter" type="button" aria-pressed="true">전체 30문항</button><button id="wrongFilter" type="button" aria-pressed="false">오답 4문항</button></div>
+<div class="question-grid" aria-label="문항별 채점 결과"><button type="button" class="q" data-q="1" aria-label="1번 정답" aria-pressed="false" aria-controls="detail">1</button>
+<button type="button" class="q wrong" data-q="2" aria-label="2번 오답" aria-pressed="true" aria-controls="detail">2</button>
+<button type="button" class="q" data-q="3" aria-label="3번 정답" aria-pressed="false" aria-controls="detail">3</button>
+<button type="button" class="q" data-q="4" aria-label="4번 정답" aria-pressed="false" aria-controls="detail">4</button>
+<button type="button" class="q" data-q="5" aria-label="5번 정답" aria-pressed="false" aria-controls="detail">5</button>
+<button type="button" class="q" data-q="6" aria-label="6번 정답" aria-pressed="false" aria-controls="detail">6</button>
+<button type="button" class="q" data-q="7" aria-label="7번 정답" aria-pressed="false" aria-controls="detail">7</button>
+<button type="button" class="q wrong" data-q="8" aria-label="8번 오답" aria-pressed="false" aria-controls="detail">8</button>
+<button type="button" class="q" data-q="9" aria-label="9번 정답" aria-pressed="false" aria-controls="detail">9</button>
+<button type="button" class="q" data-q="10" aria-label="10번 정답" aria-pressed="false" aria-controls="detail">10</button>
+<button type="button" class="q" data-q="11" aria-label="11번 정답" aria-pressed="false" aria-controls="detail">11</button>
+<button type="button" class="q" data-q="12" aria-label="12번 정답" aria-pressed="false" aria-controls="detail">12</button>
+<button type="button" class="q" data-q="13" aria-label="13번 정답" aria-pressed="false" aria-controls="detail">13</button>
+<button type="button" class="q" data-q="14" aria-label="14번 정답" aria-pressed="false" aria-controls="detail">14</button>
+<button type="button" class="q" data-q="15" aria-label="15번 정답" aria-pressed="false" aria-controls="detail">15</button>
+<button type="button" class="q" data-q="16" aria-label="16번 정답" aria-pressed="false" aria-controls="detail">16</button>
+<button type="button" class="q" data-q="17" aria-label="17번 정답" aria-pressed="false" aria-controls="detail">17</button>
+<button type="button" class="q" data-q="18" aria-label="18번 정답" aria-pressed="false" aria-controls="detail">18</button>
+<button type="button" class="q wrong" data-q="19" aria-label="19번 오답" aria-pressed="false" aria-controls="detail">19</button>
+<button type="button" class="q wrong" data-q="20" aria-label="20번 오답" aria-pressed="false" aria-controls="detail">20</button>
+<button type="button" class="q" data-q="21" aria-label="21번 정답" aria-pressed="false" aria-controls="detail">21</button>
+<button type="button" class="q" data-q="22" aria-label="22번 정답" aria-pressed="false" aria-controls="detail">22</button>
+<button type="button" class="q" data-q="23" aria-label="23번 정답" aria-pressed="false" aria-controls="detail">23</button>
+<button type="button" class="q" data-q="24" aria-label="24번 정답" aria-pressed="false" aria-controls="detail">24</button>
+<button type="button" class="q" data-q="25" aria-label="25번 정답" aria-pressed="false" aria-controls="detail">25</button>
+<button type="button" class="q" data-q="26" aria-label="26번 정답" aria-pressed="false" aria-controls="detail">26</button>
+<button type="button" class="q" data-q="27" aria-label="27번 정답" aria-pressed="false" aria-controls="detail">27</button>
+<button type="button" class="q" data-q="28" aria-label="28번 정답" aria-pressed="false" aria-controls="detail">28</button>
+<button type="button" class="q" data-q="29" aria-label="29번 정답" aria-pressed="false" aria-controls="detail">29</button>
+<button type="button" class="q" data-q="30" aria-label="30번 정답" aria-pressed="false" aria-controls="detail">30</button></div>
+<div class="legend"><span><i></i>정답</span><span><i class="bad"></i>오답</span></div>
+<div id="detail" class="details-panel" aria-live="polite"><div class="detail-top"><span class="tag bad">2번</span><span class="tag bad">오답</span><span class="tag">인용 표현</span></div>
+<h3>명령의 간접 인용</h3>
+<div class="detail-label">정답 ②</div><p class="detail-text">선생님이 준비물을 챙겨 오라고 한 명령을 간접 인용한 ②가 적절합니다. 명령의 뜻에 맞는 형태로 바꾸고 간접 인용 조사 ‘고’를 붙입니다. 원래 말 전체를 그대로 옮길 때는 큰따옴표와 직접 인용 조사 ‘라고’를 사용합니다.</p>
+<div class="detail-label">선지별 판단 근거</div><ul class="choice-list"><li><strong>①</strong> 직접 인용은 원래 말 전체를 큰따옴표로 묶어야 하는데, 일부만 묶어 인용 범위가 맞지 않습니다.</li>
+<li><strong>②</strong> 명령을 간접 인용한 ‘준비물을 챙겨 오라고’는 문장 종류와 조사 사용이 적절합니다.</li>
+<li><strong>③</strong> 원래 말 전체를 큰따옴표에 넣었지만 직접 인용 뒤의 조사 ‘라고’가 빠졌습니다.</li>
+<li><strong>④</strong> ‘라고’ 뒤에 ‘고’를 더 붙여 인용 조사가 중복되었습니다.</li>
+<li><strong>⑤</strong> 일부 표현만 큰따옴표로 묶어 직접 인용하려는 말의 범위가 맞지 않습니다.</li></ul>
+<div class="detail-label">보완 학습</div><p class="detail-text">‘준비물을 챙겨 와라.’를 직접 인용과 간접 인용으로 한 번씩 써 보세요.</p>
+<p class="detail-source">첨부 시험지 정답·해설 14쪽 대조</p></div>
+</div></section>
+<section class="section full-list">
+<div class="section-heading"><h2>오답 해설</h2><p class="hint">2번 · 8번 · 19번 · 20번</p></div>
+<details class="static-detail" id="wrong-2"><summary><span class="wrong-summary"><b>2번</b><span>명령의 간접 인용</span></span><span class="count">정답 ②</span></summary><div class="list-body"><div class="detail-top"><span class="tag bad">2번</span><span class="tag bad">오답</span><span class="tag">인용 표현</span></div>
+<h3>명령의 간접 인용</h3>
+<div class="detail-label">정답 ②</div><p class="detail-text">선생님이 준비물을 챙겨 오라고 한 명령을 간접 인용한 ②가 적절합니다. 명령의 뜻에 맞는 형태로 바꾸고 간접 인용 조사 ‘고’를 붙입니다. 원래 말 전체를 그대로 옮길 때는 큰따옴표와 직접 인용 조사 ‘라고’를 사용합니다.</p>
+<div class="detail-label">선지별 판단 근거</div><ul class="choice-list"><li><strong>①</strong> 직접 인용은 원래 말 전체를 큰따옴표로 묶어야 하는데, 일부만 묶어 인용 범위가 맞지 않습니다.</li>
+<li><strong>②</strong> 명령을 간접 인용한 ‘준비물을 챙겨 오라고’는 문장 종류와 조사 사용이 적절합니다.</li>
+<li><strong>③</strong> 원래 말 전체를 큰따옴표에 넣었지만 직접 인용 뒤의 조사 ‘라고’가 빠졌습니다.</li>
+<li><strong>④</strong> ‘라고’ 뒤에 ‘고’를 더 붙여 인용 조사가 중복되었습니다.</li>
+<li><strong>⑤</strong> 일부 표현만 큰따옴표로 묶어 직접 인용하려는 말의 범위가 맞지 않습니다.</li></ul>
+<div class="detail-label">보완 학습</div><p class="detail-text">‘준비물을 챙겨 와라.’를 직접 인용과 간접 인용으로 한 번씩 써 보세요.</p>
+<p class="detail-source">첨부 시험지 정답·해설 14쪽 대조</p></div></details>
+<details class="static-detail" id="wrong-8"><summary><span class="wrong-summary"><b>8번</b><span>직접 인용과 간접 인용의 조사</span></span><span class="count">정답 ④</span></summary><div class="list-body"><div class="detail-top"><span class="tag bad">8번</span><span class="tag bad">오답</span><span class="tag">인용 표현</span></div>
+<h3>직접 인용과 간접 인용의 조사</h3>
+<div class="detail-label">정답 ④</div><p class="detail-text">직접 인용은 원래 말을 큰따옴표로 묶고 뒤에 ‘(이)라고’를 붙입니다. 큰따옴표로 원문을 그대로 옮긴 뒤 조사 ‘고’를 붙인다는 ④는 직접 인용과 간접 인용의 형식을 섞은 설명입니다.</p>
+<div class="detail-label">선지별 판단 근거</div><ul class="choice-list"><li><strong>①</strong> 타인의 말이나 글을 자신의 말이나 글에 끌어 쓰는 인용의 설명으로 적절합니다.</li>
+<li><strong>②</strong> 원문을 그대로 옮겨 쓰는 방식이 직접 인용이라는 설명은 적절합니다.</li>
+<li><strong>③</strong> 원문을 전달자의 관점에서 요약·정리하는 방식이 간접 인용이라는 설명은 적절합니다.</li>
+<li><strong>④</strong> 직접 인용의 큰따옴표 뒤에는 ‘(이)라고’를 붙이므로 ‘고’를 쓴다는 설명은 부적절합니다.</li>
+<li><strong>⑤</strong> 타인의 말이나 글을 인용하면 신뢰도를 높이고 내용을 충실하게 할 수 있습니다.</li></ul>
+<div class="detail-label">보완 학습</div><p class="detail-text">큰따옴표 유무와 뒤에 붙는 조사를 짝지어 정리하세요.</p>
+<p class="detail-source">첨부 시험지 정답·해설 15쪽 대조</p></div></details>
+<details class="static-detail" id="wrong-19"><summary><span class="wrong-summary"><b>19번</b><span>칸딘스키의 예술관</span></span><span class="count">정답 ③</span></summary><div class="list-body"><div class="detail-top"><span class="tag bad">19번</span><span class="tag bad">오답</span><span class="tag">독서·추상화</span></div>
+<h3>칸딘스키의 예술관</h3>
+<div class="detail-label">정답 ③</div><p class="detail-text">칸딘스키는 구체적인 대상을 묘사하지 않아도 선과 색으로 아름다움을 만들어 낼 수 있다고 보았습니다. 거꾸로 놓인 자신의 그림에서 아름다움을 발견한 일화가 이 생각을 뒷받침합니다.</p>
+<div class="detail-label">선지별 판단 근거</div><ul class="choice-list"><li><strong>①</strong> 실물과의 유사성을 중시한 태도는 칸딘스키 이전 화가들의 설명입니다.</li>
+<li><strong>②</strong> 글은 음악에 대상이 없어도 되듯 그림도 선과 색으로 존재할 수 있다고 설명합니다. 둘을 반대로 대비한 진술입니다.</li>
+<li><strong>③</strong> 구체적인 대상 없이도 선과 색만으로 아름다울 수 있다는 생각이 일화와 설명에 부합합니다.</li>
+<li><strong>④</strong> 글은 추상화가 깊은 생각과 연구의 결과라고 설명하므로 노력 없이 좋은 그림이 된다는 말은 원문과 반대입니다.</li>
+<li><strong>⑤</strong> 그림 속에 실제 사물 자체를 완전히 옮겨 놓을 수 있다는 설명은 글의 주장과 반대입니다.</li></ul>
+<div class="detail-label">보완 학습</div><p class="detail-text">대상의 재현과 선·색 자체의 아름다움을 글의 근거와 연결해 설명하세요.</p>
+<p class="detail-source">첨부 시험지 정답·해설 17쪽 대조</p></div></details>
+<details class="static-detail" id="wrong-20"><summary><span class="wrong-summary"><b>20번</b><span>글에서 답을 찾을 수 있는 질문</span></span><span class="count">정답 ③</span></summary><div class="list-body"><div class="detail-top"><span class="tag bad">20번</span><span class="tag bad">오답</span><span class="tag">독서·추상화</span></div>
+<h3>글에서 답을 찾을 수 있는 질문</h3>
+<div class="detail-label">정답 ③</div><p class="detail-text">글은 칸딘스키가 감탄한 그림이 자신이 그린 그림을 거꾸로 세운 것이었다고 밝힙니다. 그러나 그 그림이 원래 무엇을 그린 것인지까지 알려 주지는 않습니다. ③은 글에서 답을 찾을 수 없는 질문입니다.</p>
+<div class="detail-label">선지별 판단 근거</div><ul class="choice-list"><li><strong>①</strong> 2문단에서 나무와 사람의 모양을 단순화한 결과를 설명하므로 답을 찾을 수 있습니다.</li>
+<li><strong>②</strong> 3문단에서 색을 단순화하면 원색이 남는다고 설명하므로 답을 찾을 수 있습니다.</li>
+<li><strong>③</strong> 글에는 자신의 그림을 거꾸로 세운 것이었다고만 나옵니다. 원래 그린 대상은 제시되지 않아 답을 찾을 수 없습니다.</li>
+<li><strong>④</strong> 5문단에서 칸딘스키 이전 화가들이 실물과 닮게 그리는 방법을 연구했다고 설명합니다.</li>
+<li><strong>⑤</strong> 8문단에서 관객이 선과 색, 그 모양과 느낌을 이야기하게 되었다고 설명합니다.</li></ul>
+<div class="detail-label">보완 학습</div><p class="detail-text">답이 있는 질문에는 근거 문단을 표시하고, 글에 없는 정보는 따로 표시하세요.</p>
+<p class="detail-source">첨부 시험지 정답·해설 18쪽 대조</p></div></details>
+</section>
+<section class="section">
+<div class="section-heading"><h2>맞춤 복습 순서</h2></div>
+<div class="review-grid">
+<article class="card priority"><h3>2번 · 명령의 간접 인용</h3><p>‘준비물을 챙겨 와라.’를 직접 인용과 간접 인용으로 한 번씩 써 보세요.</p></article>
+<article class="card priority"><h3>8번 · 직접 인용과 간접 인용의 조사</h3><p>큰따옴표 유무와 뒤에 붙는 조사를 짝지어 정리하세요.</p></article>
+<article class="card priority"><h3>19번 · 칸딘스키의 예술관</h3><p>대상의 재현과 선·색 자체의 아름다움을 글의 근거와 연결해 설명하세요.</p></article>
+<article class="card priority"><h3>20번 · 글에서 답을 찾을 수 있는 질문</h3><p>답이 있는 질문에는 근거 문단을 표시하고, 글에 없는 정보는 따로 표시하세요.</p></article>
+</div>
+</section>
+<section class="section print-table-section">
+<div class="section-heading"><h2>전체 문항 확인표</h2><p class="hint">첨부 시험지 14쪽 정답표 대조</p></div>
+<div class="card audit-scroll"><table class="audit-table"><thead><tr><th scope="col">문항</th><th scope="col">출제 개념</th><th scope="col">정답</th><th scope="col">채점</th></tr></thead><tbody><tr><td>1</td><td>능동문과 피동문의 성분 변화</td><td>③</td><td class="">정답</td></tr>
+<tr><td>2</td><td>명령의 간접 인용</td><td>②</td><td class="bad">오답</td></tr>
+<tr><td>3</td><td>간접 인용에서 유지할 정보</td><td>②</td><td class="">정답</td></tr>
+<tr><td>4</td><td>피동 접미사와 이중 피동의 분류</td><td>④</td><td class="">정답</td></tr>
+<tr><td>5</td><td>행위 대상과 결과에 초점을 두는 표현</td><td>②</td><td class="">정답</td></tr>
+<tr><td>6</td><td>직접 인용과 객관적인 느낌</td><td>④</td><td class="">정답</td></tr>
+<tr><td>7</td><td>피동 표현에 담긴 책임 회피</td><td>①</td><td class="">정답</td></tr>
+<tr><td>8</td><td>직접 인용과 간접 인용의 조사</td><td>④</td><td class="bad">오답</td></tr>
+<tr><td>9</td><td>간접 인용을 직접 인용으로 되돌리기</td><td>②</td><td class="">정답</td></tr>
+<tr><td>10</td><td>출처와 원래 의도를 지키는 인용</td><td>③</td><td class="">정답</td></tr>
+<tr><td>11</td><td>유명인의 말로 자신의 의지 드러내기</td><td>④</td><td class="">정답</td></tr>
+<tr><td>12</td><td>문장 종류에 맞는 간접 인용</td><td>⑤</td><td class="">정답</td></tr>
+<tr><td>13</td><td>전달 시점에 맞춘 시간 표현</td><td>②</td><td class="">정답</td></tr>
+<tr><td>14</td><td>능동문의 피동문 전환</td><td>⑤</td><td class="">정답</td></tr>
+<tr><td>15</td><td>피동 접미사의 정확한 형태</td><td>③</td><td class="">정답</td></tr>
+<tr><td>16</td><td>본질을 남긴 단순화의 감상</td><td>②</td><td class="">정답</td></tr>
+<tr><td>17</td><td>독자의 의문에 답하는 문장 찾기</td><td>②</td><td class="">정답</td></tr>
+<tr><td>18</td><td>제목을 단서로 내용 예측하기</td><td>④</td><td class="">정답</td></tr>
+<tr><td>19</td><td>칸딘스키의 예술관</td><td>③</td><td class="bad">오답</td></tr>
+<tr><td>20</td><td>글에서 답을 찾을 수 있는 질문</td><td>③</td><td class="bad">오답</td></tr>
+<tr><td>21</td><td>몬드리안 사례와 문단 내용</td><td>④</td><td class="">정답</td></tr>
+<tr><td>22</td><td>지시 표현의 내용 추적</td><td>①</td><td class="">정답</td></tr>
+<tr><td>23</td><td>읽기 환경을 점검하고 조정하기</td><td>②</td><td class="">정답</td></tr>
+<tr><td>24</td><td>추상화 설명 글의 중심 내용</td><td>⑤</td><td class="">정답</td></tr>
+<tr><td>25</td><td>화장품의 역할과 광고의 한계</td><td>④</td><td class="">정답</td></tr>
+<tr><td>26</td><td>상대의 입장에서 돌아보는 경험</td><td>②</td><td class="">정답</td></tr>
+<tr><td>27</td><td>깨달음을 자신의 삶에 적용하기</td><td>④</td><td class="">정답</td></tr>
+<tr><td>28</td><td>배경지식과 연결하며 읽기</td><td>④</td><td class="">정답</td></tr>
+<tr><td>29</td><td>지문 기준으로 광고 문구 판단하기</td><td>①</td><td class="">정답</td></tr>
+<tr><td>30</td><td>소비자의 주체적인 판단</td><td>③</td><td class="">정답</td></tr></tbody></table></div>
+</section>
+<footer class="report-foot"><span><b>2310 APEX · 미강중2 국어</b><br>2학기 기말고사 파이널 · 응시 범위 30문항</span><span>제공된 오답 목록 외 문항은 정답으로 반영했습니다.</span></footer>
+</main><script>const PANELS=["<div class=\"detail-top\"><span class=\"tag\">1번</span><span class=\"tag\">정답</span><span class=\"tag\">피동 표현</span></div>\n<h3>능동문과 피동문의 성분 변화</h3>\n<div class=\"detail-label\">정답 ③</div><p class=\"detail-text\">‘경찰이 범인을 쫓는다’가 ‘범인이 경찰에게 쫓긴다’로 바뀌면, 목적어 ‘범인을’은 주어 ‘범인이’가 되고 주어 ‘경찰이’는 부사어 ‘경찰에게’가 됩니다. 서술어에는 피동 접미사 ‘-기-’가 붙습니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">주어·목적어·부사어·서술어를 두 문장에서 각각 표시해 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 14쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag bad\">2번</span><span class=\"tag bad\">오답</span><span class=\"tag\">인용 표현</span></div>\n<h3>명령의 간접 인용</h3>\n<div class=\"detail-label\">정답 ②</div><p class=\"detail-text\">선생님이 준비물을 챙겨 오라고 한 명령을 간접 인용한 ②가 적절합니다. 명령의 뜻에 맞는 형태로 바꾸고 간접 인용 조사 ‘고’를 붙입니다. 원래 말 전체를 그대로 옮길 때는 큰따옴표와 직접 인용 조사 ‘라고’를 사용합니다.</p>\n<div class=\"detail-label\">선지별 판단 근거</div><ul class=\"choice-list\"><li><strong>①</strong> 직접 인용은 원래 말 전체를 큰따옴표로 묶어야 하는데, 일부만 묶어 인용 범위가 맞지 않습니다.</li>\n<li><strong>②</strong> 명령을 간접 인용한 ‘준비물을 챙겨 오라고’는 문장 종류와 조사 사용이 적절합니다.</li>\n<li><strong>③</strong> 원래 말 전체를 큰따옴표에 넣었지만 직접 인용 뒤의 조사 ‘라고’가 빠졌습니다.</li>\n<li><strong>④</strong> ‘라고’ 뒤에 ‘고’를 더 붙여 인용 조사가 중복되었습니다.</li>\n<li><strong>⑤</strong> 일부 표현만 큰따옴표로 묶어 직접 인용하려는 말의 범위가 맞지 않습니다.</li></ul>\n<div class=\"detail-label\">보완 학습</div><p class=\"detail-text\">‘준비물을 챙겨 와라.’를 직접 인용과 간접 인용으로 한 번씩 써 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 14쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">3번</span><span class=\"tag\">정답</span><span class=\"tag\">인용 표현</span></div>\n<h3>간접 인용에서 유지할 정보</h3>\n<div class=\"detail-label\">정답 ②</div><p class=\"detail-text\">‘어제’는 유리가 선생님께 말한 시점을 알려 주므로 간접 인용에서도 남겨야 합니다. 유리의 발언 속 ‘내일’은 전달일인 ‘오늘’로, 높임 표현 ‘가요’는 ‘간다’로 바꾸며 인용 조사도 ‘고’로 바꿉니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">말한 날과 전달하는 날을 따로 표시하고, 어떤 시간 표현이 누구의 시점을 기준으로 하는지 설명해 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 14쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">4번</span><span class=\"tag\">정답</span><span class=\"tag\">피동 표현</span></div>\n<h3>피동 접미사와 이중 피동의 분류</h3>\n<div class=\"detail-label\">정답 ④</div><p class=\"detail-text\">‘짜여진’에는 ‘짜-’ 뒤에 피동 접미사 ‘-이-’와 ‘-어지다’가 겹쳐 쓰였습니다. ‘담긴’은 ‘담-’에 ‘-기-’가 붙은 접미사 피동이고, ‘버려지는’은 ‘버리-’에 ‘-어지다’가 붙은 통사적 피동입니다. A는 ㉢, B는 ㉠, C는 ㉡이므로 ④입니다.</p>\n<div class=\"detail-label\">선지별 판단 근거</div><ul class=\"choice-list\"><li><strong>①</strong> A는 접미사가 없는 ㉢, B는 이중 피동 ㉠, C는 접미사 피동 ㉡이어야 하므로 배열이 맞지 않습니다.</li>\n<li><strong>②</strong> 피동 접미사가 없는 사례와 있는 사례를 바꾸어 분류했습니다.</li>\n<li><strong>③</strong> 이중 피동인 ㉠과 접미사 피동인 ㉡, 통사적 피동인 ㉢의 경로가 맞지 않습니다.</li>\n<li><strong>④</strong> A=㉢ 버려지는, B=㉠ 짜여진, C=㉡ 담긴입니다. 접미사 유무와 중복 여부를 모두 만족합니다.</li>\n<li><strong>⑤</strong> 접미사 피동 ‘담긴’을 이중 피동으로, 이중 피동 ‘짜여진’을 일반 접미사 피동으로 배치했습니다.</li></ul>\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">‘짜여진·담긴·버려지는’을 어간과 피동 요소로 나눈 뒤 탐구 과정에 다시 넣어 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 14쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">5번</span><span class=\"tag\">정답</span><span class=\"tag\">피동 표현</span></div>\n<h3>행위 대상과 결과에 초점을 두는 표현</h3>\n<div class=\"detail-label\">정답 ②</div><p class=\"detail-text\">‘찹쌀떡이 다 팔렸다’는 판매한 사람을 앞세우지 않고 찹쌀떡이 다 팔린 결과를 강조합니다. 반면 ‘이서가 찹쌀떡을 다 팔았어’는 행위 주체가 드러나는 능동문입니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">같은 사건에서 능동문과 피동문이 각각 무엇을 앞세우는지 비교하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 14쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">6번</span><span class=\"tag\">정답</span><span class=\"tag\">표현의 효과·윤리</span></div>\n<h3>직접 인용과 객관적인 느낌</h3>\n<div class=\"detail-label\">정답 ④</div><p class=\"detail-text\">[B]는 큰따옴표로 원래 발언을 그대로 옮긴 직접 인용입니다. 직접 인용에서는 원래 발언 상황의 시간·높임 표현 등을 유지하므로, 기자의 관점에서 재구성했다는 ④가 부적절합니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">직접 인용과 간접 인용의 표지, 원래 말의 보존 여부를 함께 점검하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 15쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">7번</span><span class=\"tag\">정답</span><span class=\"tag\">피동 표현</span></div>\n<h3>피동 표현에 담긴 책임 회피</h3>\n<div class=\"detail-label\">정답 ①</div><p class=\"detail-text\">화분을 깬 아이가 ‘화분이 깨졌어요’라고 하면 자신을 행위 주체로 밝히지 않고 깨진 상황에 초점을 둡니다. 이 상황에서는 책임을 피하려는 의도로 해석할 수 있습니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">‘내가 화분을 깼어요’와 비교하여 행위 주체가 드러나는 정도를 말해 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 15쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag bad\">8번</span><span class=\"tag bad\">오답</span><span class=\"tag\">인용 표현</span></div>\n<h3>직접 인용과 간접 인용의 조사</h3>\n<div class=\"detail-label\">정답 ④</div><p class=\"detail-text\">직접 인용은 원래 말을 큰따옴표로 묶고 뒤에 ‘(이)라고’를 붙입니다. 큰따옴표로 원문을 그대로 옮긴 뒤 조사 ‘고’를 붙인다는 ④는 직접 인용과 간접 인용의 형식을 섞은 설명입니다.</p>\n<div class=\"detail-label\">선지별 판단 근거</div><ul class=\"choice-list\"><li><strong>①</strong> 타인의 말이나 글을 자신의 말이나 글에 끌어 쓰는 인용의 설명으로 적절합니다.</li>\n<li><strong>②</strong> 원문을 그대로 옮겨 쓰는 방식이 직접 인용이라는 설명은 적절합니다.</li>\n<li><strong>③</strong> 원문을 전달자의 관점에서 요약·정리하는 방식이 간접 인용이라는 설명은 적절합니다.</li>\n<li><strong>④</strong> 직접 인용의 큰따옴표 뒤에는 ‘(이)라고’를 붙이므로 ‘고’를 쓴다는 설명은 부적절합니다.</li>\n<li><strong>⑤</strong> 타인의 말이나 글을 인용하면 신뢰도를 높이고 내용을 충실하게 할 수 있습니다.</li></ul>\n<div class=\"detail-label\">보완 학습</div><p class=\"detail-text\">큰따옴표 유무와 뒤에 붙는 조사를 짝지어 정리하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 15쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">9번</span><span class=\"tag\">정답</span><span class=\"tag\">인용 표현</span></div>\n<h3>간접 인용을 직접 인용으로 되돌리기</h3>\n<div class=\"detail-label\">정답 ②</div><p class=\"detail-text\">‘먹자고’는 함께 먹자고 제안한 청유 표현을 간접 인용한 것입니다. 원래 말 ‘저녁에 김치찌개를 먹자.’를 큰따옴표로 묶고 ‘라고’를 붙인 ②가 적절합니다. 원래 상황의 인칭·시점·문장 종류를 보존해야 합니다.</p>\n<div class=\"detail-label\">선지별 판단 근거</div><ul class=\"choice-list\"><li><strong>①</strong> 시간·장소 표현은 원래 발언 상황을 확인해 복원해야 하며, 근거 없이 ‘어제’를 ‘오늘’로 바꾸면 안 됩니다.</li>\n<li><strong>②</strong> 청유의 뜻을 ‘먹자’로 복원하고 큰따옴표와 ‘라고’를 사용했으므로 적절합니다.</li>\n<li><strong>③</strong> 친구가 말한 ‘내일’을 ‘어제’로 바꾸면 발언 시점이 어긋납니다.</li>\n<li><strong>④</strong> ‘앉으라고’는 명령이므로 원래 말도 ‘자리에 빨리 앉아라.’로 복원해야 합니다.</li>\n<li><strong>⑤</strong> 간접 인용의 ‘자기’는 원래 말한 수진이므로 직접 인용에서는 ‘나는 수학 과제가 너무 어렵다.’로 바꾸어야 합니다.</li></ul>\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">청유·명령·의문을 먼저 구분한 다음 원래 말의 형태로 복원해 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 15쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">10번</span><span class=\"tag\">정답</span><span class=\"tag\">표현의 효과·윤리</span></div>\n<h3>출처와 원래 의도를 지키는 인용</h3>\n<div class=\"detail-label\">정답 ③</div><p class=\"detail-text\">ⓐ는 베이컨의 말을 출처와 함께 직접 인용하고, ⓑ는 전문가의 말을 요약하여 간접 인용합니다. 두 표현은 출처를 밝히고 인용한 말의 원래 뜻을 훼손하지 않는 범위에서 주장을 뒷받침합니다.</p>\n<div class=\"detail-label\">선지별 판단 근거</div><ul class=\"choice-list\"><li><strong>①</strong> ⓐ는 큰따옴표와 ‘라고’를 쓴 직접 인용이므로 간접 인용이라는 분류가 맞지 않습니다.</li>\n<li><strong>②</strong> ⓑ는 큰따옴표 없이 내용을 요약하고 ‘고’를 붙인 간접 인용입니다.</li>\n<li><strong>③</strong> 출처를 밝히고 원래 의도를 훼손하지 않으며 내용을 충실하게 한다는 평가가 적절합니다.</li>\n<li><strong>④</strong> ⓑ는 간접 인용이므로 ‘라고’ 대신 ‘고’를 쓴 것이 올바릅니다.</li>\n<li><strong>⑤</strong> 두 인용은 출처를 밝히며 본래 뜻을 유지합니다. 자의적 변형으로 주관적 감정을 강조한 사례라는 설명은 맞지 않습니다.</li></ul>\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">직접·간접 인용을 구별하고, 출처·의도 보존·글에 주는 효과를 각각 확인하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 15쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">11번</span><span class=\"tag\">정답</span><span class=\"tag\">표현의 효과·윤리</span></div>\n<h3>유명인의 말로 자신의 의지 드러내기</h3>\n<div class=\"detail-label\">정답 ④</div><p class=\"detail-text\">선수는 유명 야구 선수의 말을 빌려 끝날 때까지 최선을 다하겠다는 자신의 의지를 간접적으로 나타냅니다. 전문가의 말을 인용하는 다른 사례는 글의 신뢰도와 내용의 충실함을 높입니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">인용 표현을 썼다는 사실에 그치지 말고, 해당 상황에서 얻는 효과를 설명하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 16쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">12번</span><span class=\"tag\">정답</span><span class=\"tag\">인용 표현</span></div>\n<h3>문장 종류에 맞는 간접 인용</h3>\n<div class=\"detail-label\">정답 ⑤</div><p class=\"detail-text\">‘일찍 일어나’는 명령이므로 간접 인용에서는 ‘일찍 일어나라고’가 됩니다. 평서형 어미를 붙여 ‘일찍 일어난다고’로 바꾸면 명령의 뜻이 달라집니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">평서·의문·명령·청유의 간접 인용 형식을 각각 한 문장씩 만들어 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 16쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">13번</span><span class=\"tag\">정답</span><span class=\"tag\">인용 표현</span></div>\n<h3>전달 시점에 맞춘 시간 표현</h3>\n<div class=\"detail-label\">정답 ②</div><p class=\"detail-text\">유리가 어제 말한 ‘내일’은 혜지가 오늘 전할 때 ‘오늘’이 됩니다. 평서문의 뜻을 유지하여 ‘오늘 경주로 여행을 간다고’로 바꾸어야 합니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">발언일과 전달일을 시간표 위에 놓고 ‘내일→오늘’의 근거를 설명하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 16쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">14번</span><span class=\"tag\">정답</span><span class=\"tag\">피동 표현</span></div>\n<h3>능동문의 피동문 전환</h3>\n<div class=\"detail-label\">정답 ⑤</div><p class=\"detail-text\">‘사육하다’에 ‘-되다’가 결합해 ‘사육되다’가 됩니다. 능동문의 목적어 ‘오리를’은 피동문의 주어 ‘오리가’로, 주어 ‘농부가’는 ‘농부에게’라는 부사어로 바뀝니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">문장 성분의 변화와 서술어 형성 방식을 함께 적어 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 16쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">15번</span><span class=\"tag\">정답</span><span class=\"tag\">피동 표현</span></div>\n<h3>피동 접미사의 정확한 형태</h3>\n<div class=\"detail-label\">정답 ③</div><p class=\"detail-text\">‘낳다’의 피동사는 ‘낳이다’이므로 ‘낳-’ 뒤에는 ‘-이-’가 붙습니다. ‘업히다’의 ‘-히-’, ‘밀리다’의 ‘-리-’, ‘안기다’의 ‘-기-’와 구별해야 합니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">능동사와 피동사를 짝지어 쓰고 두 형태 사이에 추가된 요소를 찾아보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 16쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">16번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·추상화</span></div>\n<h3>본질을 남긴 단순화의 감상</h3>\n<div class=\"detail-label\">정답 ②</div><p class=\"detail-text\">글은 모양과 색을 단순화하여 본질을 남기는 추상화의 원리를 설명합니다. 자연의 다양한 형태를 선과 색으로 단순화한 데 주목하는 ②가 이 설명에 맞습니다.</p>\n<div class=\"detail-label\">선지별 판단 근거</div><ul class=\"choice-list\"><li><strong>①</strong> 실제 사과나무와 닮았는지 따지는 감상은 글에서 설명한 추상화 감상의 초점과 거리가 있습니다.</li>\n<li><strong>②</strong> 형태를 선과 색으로 단순화하여 본질을 남긴 데 주목하므로 적절합니다.</li>\n<li><strong>③</strong> 실제 꽃잎 색과 닮았는지로 판단하는 것은 대상의 재현 정도를 기준으로 한 감상입니다.</li>\n<li><strong>④</strong> 추상화를 대충 물감만 바른 것으로 보는 태도는 글쓴이가 바로잡으려는 오해입니다.</li>\n<li><strong>⑤</strong> 그림 속 사과나무를 실제로 만지고 냄새 맡고 싶다는 반응은 실물처럼 재현된 대상을 보는 감상에 가깝습니다.</li></ul>\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">그림이 실제 대상과 얼마나 닮았는지 살피는 감상과 본질을 남긴 방식에 주목하는 감상을 구분하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 17쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">17번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·추상화</span></div>\n<h3>독자의 의문에 답하는 문장 찾기</h3>\n<div class=\"detail-label\">정답 ②</div><p class=\"detail-text\">모두 본질만 남기면 그림이 같아지지 않느냐는 질문에는 화가마다 남기고 덜어 내는 방식이 달라 다양한 그림이 나온다는 문장이 답이 됩니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">질문이 묻는 핵심을 한 문장으로 줄인 뒤 그에 직접 답하는 문장을 찾아보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 17쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">18번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·추상화</span></div>\n<h3>제목을 단서로 내용 예측하기</h3>\n<div class=\"detail-label\">정답 ④</div><p class=\"detail-text\">‘추상화는 낙서가 아니야’는 추상화를 낙서로 보는 오해를 바로잡는 제목입니다. 제목을 통해 추상화의 의미와 가치에 대한 설명을 예상할 수 있지만, 두 대상의 공통점과 차이점을 비교·대조하는 전개를 단정하기는 어렵습니다.</p>\n<div class=\"detail-label\">선지별 판단 근거</div><ul class=\"choice-list\"><li><strong>①</strong> 제목이 낙서라는 오해를 부정하므로 그런 오해를 가진 독자가 있음을 예상할 수 있습니다.</li>\n<li><strong>②</strong> 추상화의 진정한 의미를 알려 줄 것이라는 예측은 제목에 부합합니다.</li>\n<li><strong>③</strong> 추상화의 가치를 옹호하려는 긍정적 관점을 예상할 수 있습니다.</li>\n<li><strong>④</strong> 두 대상의 공통점·차이점을 비교·대조하리라는 전개까지 제목만으로 정하기 어려우므로 부적절합니다.</li>\n<li><strong>⑤</strong> 추상화에 대한 흔한 오해를 바로잡는 글이라는 예측은 적절합니다.</li></ul>\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">제목이 드러내는 문제의식과 제목만으로 알 수 있는 범위를 나누어 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 17쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag bad\">19번</span><span class=\"tag bad\">오답</span><span class=\"tag\">독서·추상화</span></div>\n<h3>칸딘스키의 예술관</h3>\n<div class=\"detail-label\">정답 ③</div><p class=\"detail-text\">칸딘스키는 구체적인 대상을 묘사하지 않아도 선과 색으로 아름다움을 만들어 낼 수 있다고 보았습니다. 거꾸로 놓인 자신의 그림에서 아름다움을 발견한 일화가 이 생각을 뒷받침합니다.</p>\n<div class=\"detail-label\">선지별 판단 근거</div><ul class=\"choice-list\"><li><strong>①</strong> 실물과의 유사성을 중시한 태도는 칸딘스키 이전 화가들의 설명입니다.</li>\n<li><strong>②</strong> 글은 음악에 대상이 없어도 되듯 그림도 선과 색으로 존재할 수 있다고 설명합니다. 둘을 반대로 대비한 진술입니다.</li>\n<li><strong>③</strong> 구체적인 대상 없이도 선과 색만으로 아름다울 수 있다는 생각이 일화와 설명에 부합합니다.</li>\n<li><strong>④</strong> 글은 추상화가 깊은 생각과 연구의 결과라고 설명하므로 노력 없이 좋은 그림이 된다는 말은 원문과 반대입니다.</li>\n<li><strong>⑤</strong> 그림 속에 실제 사물 자체를 완전히 옮겨 놓을 수 있다는 설명은 글의 주장과 반대입니다.</li></ul>\n<div class=\"detail-label\">보완 학습</div><p class=\"detail-text\">대상의 재현과 선·색 자체의 아름다움을 글의 근거와 연결해 설명하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 17쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag bad\">20번</span><span class=\"tag bad\">오답</span><span class=\"tag\">독서·추상화</span></div>\n<h3>글에서 답을 찾을 수 있는 질문</h3>\n<div class=\"detail-label\">정답 ③</div><p class=\"detail-text\">글은 칸딘스키가 감탄한 그림이 자신이 그린 그림을 거꾸로 세운 것이었다고 밝힙니다. 그러나 그 그림이 원래 무엇을 그린 것인지까지 알려 주지는 않습니다. ③은 글에서 답을 찾을 수 없는 질문입니다.</p>\n<div class=\"detail-label\">선지별 판단 근거</div><ul class=\"choice-list\"><li><strong>①</strong> 2문단에서 나무와 사람의 모양을 단순화한 결과를 설명하므로 답을 찾을 수 있습니다.</li>\n<li><strong>②</strong> 3문단에서 색을 단순화하면 원색이 남는다고 설명하므로 답을 찾을 수 있습니다.</li>\n<li><strong>③</strong> 글에는 자신의 그림을 거꾸로 세운 것이었다고만 나옵니다. 원래 그린 대상은 제시되지 않아 답을 찾을 수 없습니다.</li>\n<li><strong>④</strong> 5문단에서 칸딘스키 이전 화가들이 실물과 닮게 그리는 방법을 연구했다고 설명합니다.</li>\n<li><strong>⑤</strong> 8문단에서 관객이 선과 색, 그 모양과 느낌을 이야기하게 되었다고 설명합니다.</li></ul>\n<div class=\"detail-label\">보완 학습</div><p class=\"detail-text\">답이 있는 질문에는 근거 문단을 표시하고, 글에 없는 정보는 따로 표시하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 18쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">21번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·추상화</span></div>\n<h3>몬드리안 사례와 문단 내용</h3>\n<div class=\"detail-label\">정답 ④</div><p class=\"detail-text\">④문단은 몬드리안이 나무의 본질을 남기고 나머지는 단순화·생략해 추상화를 그렸다고 설명합니다. 개별 문단의 내용이 선지와 정확히 대응하는지 확인해야 합니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">모양·색의 단순화, 몬드리안 사례, 이전 화가들의 재현 방식을 문단별로 정리하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 18쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">22번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·추상화</span></div>\n<h3>지시 표현의 내용 추적</h3>\n<div class=\"detail-label\">정답 ①</div><p class=\"detail-text\">‘이런 생각’은 바로 앞 ⑦문단을 가리킵니다. 현실을 화면에 완전히 옮길 수는 없고, 그림은 구체적인 대상을 반드시 묘사하지 않아도 선과 색으로 존재할 수 있다는 생각입니다.</p>\n<div class=\"detail-label\">선지별 판단 근거</div><ul class=\"choice-list\"><li><strong>①</strong> ⑦문단은 그림에 현실을 완전히 옮길 수 없다고 설명하므로 적절합니다.</li>\n<li><strong>②</strong> 실물처럼 그리는 구체적 방법을 찾았다는 것은 칸딘스키 이전 화가들의 연구에 해당합니다.</li>\n<li><strong>③</strong> 그림을 만져도 그려진 세상에 닿을 수 없다고 설명하므로 반대 진술입니다.</li>\n<li><strong>④</strong> 음악에 황제가 없어도 되듯 그림에도 구체적 대상이 필수는 아니라는 내용과 반대입니다.</li>\n<li><strong>⑤</strong> 모든 예술이 웅장한 감동을 주어야 한다는 주장은 ⑦문단에 없습니다.</li></ul>\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">지시어 앞 문단의 내용을 먼저 요약한 뒤, 그 요약과 선지를 대응시켜 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 18쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">23번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·추상화</span></div>\n<h3>읽기 환경을 점검하고 조정하기</h3>\n<div class=\"detail-label\">정답 ②</div><p class=\"detail-text\">주변 소음으로 집중이 흐트러져 조용한 곳으로 옮기는 것은 자신의 읽기 환경을 점검하고 조정하는 행동입니다. 제목으로 예측하기나 내용에 의문을 품고 답을 찾는 활동과 구분해야 합니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">읽기 전·중·후 중 언제 하는 행동인지와 무엇을 점검하는 행동인지 설명하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 18쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">24번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·추상화</span></div>\n<h3>추상화 설명 글의 중심 내용</h3>\n<div class=\"detail-label\">정답 ⑤</div><p class=\"detail-text\">글은 추상화를 낙서로 여기는 오해를 바로잡고, 본질인 선과 색으로 사람의 마음을 움직이려는 추상화의 의미를 설명합니다. 부분 사례를 글 전체의 주제로 확대하지 않도록 확인합니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">처음의 문제 제기와 마지막 결론을 연결하여 글의 중심 내용을 정리하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 19쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">25번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·화장품·관점</span></div>\n<h3>화장품의 역할과 광고의 한계</h3>\n<div class=\"detail-label\">정답 ④</div><p class=\"detail-text\">글 (가)는 화장품의 기본 성분과 역할을 설명하며, 지문에 제시된 가이드라인이 의학적 효능을 암시하는 광고 표현을 제한한다고 말합니다. 이를 의학적 효능 광고를 장려한다는 뜻으로 읽으면 원문과 반대가 됩니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">지문에서 화장품의 역할로 제시한 내용과 과장 광고로 든 내용을 구분하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 19쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">26번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·화장품·관점</span></div>\n<h3>상대의 입장에서 돌아보는 경험</h3>\n<div class=\"detail-label\">정답 ②</div><p class=\"detail-text\">케이는 글쓴이의 이야기를 들으며 갈등 상대가 어떤 사람인지 묻습니다. 글쓴이는 그 사람의 입장에서 자신이 어떻게 보일지 돌아보고, 사건과 거리를 두어 보는 시선을 얻게 됩니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">케이의 질문 → 글쓴이가 한 생각 → 새롭게 얻은 시선의 순서로 정리하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 19쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">27번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·화장품·관점</span></div>\n<h3>깨달음을 자신의 삶에 적용하기</h3>\n<div class=\"detail-label\">정답 ④</div><p class=\"detail-text\">진정한 친구가 상황을 객관적으로 보게 돕는다는 깨달음을 얻고, 친구의 조언을 돌아보며 자신을 살피는 기회로 삼는 ④가 적절합니다. 글쓴이의 생각이 어떻게 달라졌는지 확인하며 적용합니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">글의 깨달음에 맞는 행동과 그에 어긋나는 행동을 하나씩 만들어 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 19쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">28번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·화장품·관점</span></div>\n<h3>배경지식과 연결하며 읽기</h3>\n<div class=\"detail-label\">정답 ④</div><p class=\"detail-text\">평소 뉴스에서 본 과대광고 적발 사례를 떠올려 가이드라인 설명과 연결하는 것은 배경지식을 활용하는 읽기입니다. 제목으로 예측하기, 어휘 문제 해결, 읽은 뒤의 추가 자료 탐색과 구분합니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">읽기 과정에서 사용한 단서를 제목·배경지식·어휘·추가 탐색으로 나누어 보세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 20쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">29번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·화장품·관점</span></div>\n<h3>지문 기준으로 광고 문구 판단하기</h3>\n<div class=\"detail-label\">정답 ①</div><p class=\"detail-text\">A 광고는 지문에 제시된 보습의 역할만을 말하고 의학적 효능을 내세우지 않습니다. 지문에 나온 역할의 범위와 광고 문구를 대조해 판단해야 합니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">광고 문구의 핵심 표현을 밑줄 긋고, 지문에 제시된 판단 기준과 대응시키세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 20쪽 대조</p>","<div class=\"detail-top\"><span class=\"tag\">30번</span><span class=\"tag\">정답</span><span class=\"tag\">독서·화장품·관점</span></div>\n<h3>소비자의 주체적인 판단</h3>\n<div class=\"detail-label\">정답 ③</div><p class=\"detail-text\">글과 &lt;보기&gt;는 규제만으로는 교묘한 광고를 모두 막기 어렵다는 문제를 다룹니다. 소비자가 제품의 역할과 기능적 한계를 정확히 인식하고 합리적으로 선택해야 한다는 ③이 적절합니다.</p>\n\n<div class=\"detail-label\">복습 점검</div><p class=\"detail-text\">두 글에 공통으로 나타나는 문제와 해결 방향을 각각 정리하세요.</p>\n<p class=\"detail-source\">첨부 시험지 정답·해설 20쪽 대조</p>"];
+const WRONG=new Set([2,8,19,20]);
+const buttons=[...document.querySelectorAll('[data-q]')];
+const panel=document.getElementById('detail');
+function showQuestion(number){
+  if(!Number.isInteger(number)||number<1||number>PANELS.length)return;
+  buttons.forEach(button=>button.setAttribute('aria-pressed',String(Number(button.dataset.q)===number)));
+  panel.innerHTML=PANELS[number-1];
+}
+function filterQuestions(wrongOnly){
+  buttons.forEach(button=>button.hidden=wrongOnly&&!WRONG.has(Number(button.dataset.q)));
+  document.getElementById('allFilter').setAttribute('aria-pressed',String(!wrongOnly));
+  document.getElementById('wrongFilter').setAttribute('aria-pressed',String(wrongOnly));
+  const current=buttons.find(button=>button.getAttribute('aria-pressed')==='true');
+  if(wrongOnly&&(!current||!WRONG.has(Number(current.dataset.q))))showQuestion([...WRONG][0]);
+}
+buttons.forEach(button=>button.addEventListener('click',()=>showQuestion(Number(button.dataset.q))));
+document.getElementById('allFilter').addEventListener('click',()=>filterQuestions(false));
+document.getElementById('wrongFilter').addEventListener('click',()=>filterQuestions(true));
+document.getElementById('printBtn').addEventListener('click',()=>window.print());
+let previouslyOpen=[];
+window.addEventListener('beforeprint',()=>{
+  const sections=[...document.querySelectorAll('details')];
+  previouslyOpen=sections.map(section=>section.open);
+  sections.forEach(section=>section.open=true);
+});
+window.addEventListener('afterprint',()=>{
+  document.querySelectorAll('details').forEach((section,index)=>section.open=previouslyOpen[index]);
+});
+showQuestion(2);</script></body></html>
